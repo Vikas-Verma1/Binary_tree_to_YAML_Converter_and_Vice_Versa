@@ -1,0 +1,11 @@
+value: 10
+left:
+  value: 25
+  left:
+    value: 13
+  right:
+    value: 98
+right:
+  value: 45
+  right:
+    value: 8
